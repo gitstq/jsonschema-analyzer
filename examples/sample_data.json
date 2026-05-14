@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "张三",
+      "email": "zhangsan@example.com",
+      "age": 28,
+      "is_active": true,
+      "profile": {
+        "avatar": "https://example.com/avatar1.jpg",
+        "bio": "软件工程师",
+        "location": {
+          "city": "北京",
+          "country": "中国"
+        }
+      },
+      "tags": ["python", "javascript", "golang"],
+      "created_at": "2024-01-15T08:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "李四",
+      "email": "lisi@example.com",
+      "age": 32,
+      "is_active": false,
+      "profile": {
+        "avatar": "https://example.com/avatar2.jpg",
+        "bio": "产品经理",
+        "location": {
+          "city": "上海",
+          "country": "中国"
+        }
+      },
+      "tags": ["product", "design"],
+      "created_at": "2024-02-20T14:45:00Z"
+    }
+  ],
+  "metadata": {
+    "total_count": 2,
+    "page": 1,
+    "per_page": 10,
+    "version": "1.0.0"
+  }
+}

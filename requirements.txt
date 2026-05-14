@@ -1,0 +1,9 @@
+# JSON Schema Analyzer - 依赖文件
+# Python 3.7+ 标准库即可运行，无需第三方依赖
+
+# 可选依赖（用于开发测试）
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=1.0.0
